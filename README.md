@@ -30,7 +30,7 @@ Dashboard interaktif **HR Attrition Analysis Dashboard — Jaya Jaya Maju** disu
 
 Tautan dashboard: [Tableau Public — HR Attrition Analysis Dashboard - Jaya Jaya Maju](https://public.tableau.com/app/profile/dea.yuliani.sabrina/viz/HRAttributionAnalysisDashboard-JayaJayaMaju/Dashboard1)
 
-![HR Attrition Analysis Dashboard](contoh-dashboard.jpg)
+![HR Attrition Analysis Dashboard](HR Attrition Analysis Dashboard - Jaya Jaya Maju.jpg)
 
 ## Conclusion
 Tingkat *attrition rate* Jaya Jaya Maju (**16,92%**, 179 dari 1.058 karyawan) berada di atas ambang 10% dan tidak merata di seluruh organisasi. Tekanan beban kerja—terutama lembur (**31,92%**), kombinasi rendahnya kepuasan kerja dan *work-life balance* (**44,44%**), serta peran dengan turnover tinggi seperti *Sales Representative* (**43,10%**) dan *Laboratory Technician* (**26,06%**) menjadi indikator utama yang perlu ditangani secara terarah.
