@@ -1,7 +1,7 @@
 # Proyek Akhir: Menyelesaikan Permasalahan Human Resources (Jaya Jaya Maju)
 
 ## Business Understanding
-Jaya Jaya Maju merupakan perusahaan multinasional yang telah berdiri sejak tahun 2000 dan memiliki lebih dari 1.000 karyawan yang tersebar di seluruh penjuru negeri. Meskipun perusahaan terus berkembang secara skala bisnis, departemen Human Resources (HR) menghadapi tantangan serius dalam mempertahankan talenta. Saat ini, tingkat *attrition rate* (rasio jumlah karyawan yang keluar dibandingkan total karyawan keseluruhan) tercatat melebihi 10% (pada dataset bersih terukur **16,92%**, yakni 179 dari 1.058 karyawan)[cite: 11]. Tingginya angka keluarnya karyawan ini berpotensi meningkatkan biaya rekrutmen, beban pelatihan karyawan baru, serta mengganggu stabilitas operasional tim.
+Jaya Jaya Maju merupakan perusahaan multinasional yang telah berdiri sejak tahun 2000 dan memiliki lebih dari 1.000 karyawan yang tersebar di seluruh penjuru negeri. Meskipun perusahaan terus berkembang secara skala bisnis, departemen Human Resources (HR) menghadapi tantangan serius dalam mempertahankan talenta. Saat ini, tingkat *attrition rate* (rasio jumlah karyawan yang keluar dibandingkan total karyawan keseluruhan) tercatat melebihi 10% (pada dataset bersih terukur **16,92%**, yakni 179 dari 1.058 karyawan). Tingginya angka keluarnya karyawan ini berpotensi meningkatkan biaya rekrutmen, beban pelatihan karyawan baru, serta mengganggu stabilitas operasional tim.
 
 ## Permasalahan Bisnis
 Berdasarkan latar belakang tersebut, permasalahan utama yang ingin diselesaikan dalam proyek ini adalah:
@@ -17,23 +17,23 @@ Cakupan pekerjaan pada proyek ini meliputi:
 4. **Business Dashboard & Rekomendasi**: Membuat dashboard interaktif untuk departemen HR dan menyusun rekomendasi *action items* berbasis data.
 
 ## Persiapan
-- Sumber data: Dataset karyawan internal Jaya Jaya Maju (`employee_data.csv` / hasil pembersihan `employee_data_clean` sebanyak 1.058 baris dan 37 kolom) yang mencakup atribut demografis, metrik pekerjaan, kompensasi, tingkat kepuasan, serta status *attrition*[cite: 8, 11].
+- Sumber data: Dataset karyawan internal Jaya Jaya Maju (`employee_data.csv` / hasil pembersihan `employee_data_clean` sebanyak 1.058 baris dan 37 kolom) yang mencakup atribut demografis, metrik pekerjaan, kompensasi, tingkat kepuasan, serta status *attrition*.
 - Setup environment: Eksplorasi, pembersihan data, dan pemodelan dilakukan menggunakan Google Colab (Python 3) dengan *library* utama `pandas`, `numpy`, `matplotlib`, `seaborn`, dan `scikit-learn`, serta visualisasi akhir menggunakan Tableau Public.
 
 ## Business Dashboard
-Dashboard interaktif **HR Attrition Analysis Dashboard — Jaya Jaya Maju** disusun untuk membantu tim HR memantau ringkasan metrik utama dan titik rawan *attrition* dalam satu tampilan[cite: 11, 14]:
-- **KPI Summary**: Menampilkan *Attrition Rate* **16,92%**, *Total Karyawan* **1.058**, dan *Karyawan Keluar* **179**[cite: 11, 14].
-- **Attrition by OverTime**: Membandingkan tingkat keluar karyawan lembur (**31,92%**) vs non-lembur (**10,79%**)[cite: 11, 14].
-- **Attrition by Dept & Marital**: Memetakan variasi atrisi lintas departemen (*Human Resources*, *Research & Development*, *Sales*) dan status pernikahan[cite: 11, 14].
-- **Attrition by JobRole**: Mengurutkan jabatan dengan risiko tertinggi seperti *Sales Representative* (**43,10%**) dan *Laboratory Technician* (**26,06%**)[cite: 11, 14].
-- **Attrition by Satisfaction & WLB**: *Heatmap* kombinasi *Job Satisfaction* dan *Work Life Balance* untuk mendeteksi sel dengan atrisi tertinggi (misalnya *Low Job Satisfaction* + *Low WLB* sebesar **44,44%**)[cite: 11, 14].
+Dashboard interaktif **HR Attrition Analysis Dashboard — Jaya Jaya Maju** disusun untuk membantu tim HR memantau ringkasan metrik utama dan titik rawan *attrition* dalam satu tampilan:
+- **KPI Summary**: Menampilkan *Attrition Rate* **16,92%**, *Total Karyawan* **1.058**, dan *Karyawan Keluar* **179**.
+- **Attrition by OverTime**: Membandingkan tingkat keluar karyawan lembur (**31,92%**) vs non-lembur (**10,79%**).
+- **Attrition by Dept & Marital**: Memetakan variasi atrisi lintas departemen (*Human Resources*, *Research & Development*, *Sales*) dan status pernikahan.
+- **Attrition by JobRole**: Mengurutkan jabatan dengan risiko tertinggi seperti *Sales Representative* (**43,10%**) dan *Laboratory Technician* (**26,06%**).
+- **Attrition by Satisfaction & WLB**: *Heatmap* kombinasi *Job Satisfaction* dan *Work Life Balance* untuk mendeteksi sel dengan atrisi tertinggi (misalnya *Low Job Satisfaction* + *Low WLB* sebesar **44,44%**).
 
-Tautan dashboard: [Tableau Public — HR Attrition Analysis Dashboard - Jaya Jaya Maju](https://public.tableau.com/app/profile/dea.yuliani.sabrina/viz/HRAttributionAnalysisDashboard-JayaJayaMaju/Dashboard1)[cite: 14]
+Tautan dashboard: [Tableau Public — HR Attrition Analysis Dashboard - Jaya Jaya Maju](https://public.tableau.com/app/profile/dea.yuliani.sabrina/viz/HRAttributionAnalysisDashboard-JayaJayaMaju/Dashboard1)
 
 ![HR Attrition Analysis Dashboard](contoh-dashboard.jpg)
 
 ## Conclusion
-Tingkat *attrition rate* Jaya Jaya Maju (**16,92%**, 179 dari 1.058 karyawan) berada di atas ambang 10% dan tidak merata di seluruh organisasi[cite: 11, 14]. Tekanan beban kerja—terutama lembur (**31,92%**), kombinasi rendahnya kepuasan kerja dan *work-life balance* (**44,44%**), serta peran dengan turnover tinggi seperti *Sales Representative* (**43,10%**) dan *Laboratory Technician* (**26,06%**)—menjadi indikator utama yang perlu ditangani secara terarah[cite: 11, 14].
+Tingkat *attrition rate* Jaya Jaya Maju (**16,92%**, 179 dari 1.058 karyawan) berada di atas ambang 10% dan tidak merata di seluruh organisasi. Tekanan beban kerja—terutama lembur (**31,92%**), kombinasi rendahnya kepuasan kerja dan *work-life balance* (**44,44%**), serta peran dengan turnover tinggi seperti *Sales Representative* (**43,10%**) dan *Laboratory Technician* (**26,06%**)—menjadi indikator utama yang perlu ditangani secara terarah.
 
 ## Rekomendasi Action Items (Optional)
 - Evaluasi kuota dan kebijakan lembur (*OverTime*) pada tim dengan atrisi tinggi, disertai rotasi beban kerja dan batas jam lembur mingguan.
