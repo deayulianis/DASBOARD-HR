@@ -41,7 +41,7 @@ Dashboard interaktif **HR Attrition Analysis Dashboard — Jaya Jaya Maju** disu
 - **Attrition by JobRole**: Mengurutkan jabatan dengan risiko tertinggi seperti *Sales Representative* (**43,10%**) dan *Laboratory Technician* (**26,06%**).
 - **Attrition by Satisfaction & WLB**: *Heatmap* kombinasi *Job Satisfaction* dan *Work Life Balance* untuk mendeteksi sel dengan atrisi tertinggi (misalnya *Low Job Satisfaction* + *Low WLB* sebesar **44,44%**).
 
-Tautan dashboard: [Tableau Public — HR Attrition Analysis Dashboard - Jaya Jaya Maju](https://public.tableau.com/app/profile/dea.yuliani.sabrina/viz/HRAttributionAnalysisDashboard-JayaJayaMaju/Dashboard1)
+Tautan dashboard: [Tableau Public — HR Attrition Analysis Dashboard - Jaya Jaya Maju](https://public.tableau.com/app/profile/dea.yuliani.sabrina/viz/HRAttritionAnalysisDashboard-JayaJayaMaju/Dashboard1)
 
 ![HR Attrition Analysis Dashboard](dea_yuliani_sabrina_dicoding-dashboard.png)
 
