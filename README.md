@@ -1,7 +1,7 @@
 # Proyek Akhir: Menyelesaikan Permasalahan Human Resources (Jaya Jaya Maju)
 
 ## Business Understanding
-Jaya Jaya Maju merupakan perusahaan multinasional yang telah berdiri sejak tahun 2000 dan memiliki lebih dari 1.000 karyawan yang tersebar di seluruh penjuru negeri. Meskipun perusahaan terus berkembang secara skala bisnis, departemen Human Resources (HR) menghadapi tantangan serius dalam mempertahankan talenta. Saat ini, tingkat *attrition rate* (rasio jumlah karyawan yang keluar dibandingkan total karyawan keseluruhan) tercatat melebihi 10% (pada dataset bersih terukur **16,92%**, yakni 179 dari 1.058 karyawan). Tingginya angka keluarnya karyawan ini berpotensi meningkatkan biaya rekrutmen, beban pelatihan karyawan baru, serta mengganggu stabilitas operasional tim.
+Jaya Jaya Maju merupakan perusahaan multinasional yang telah berdiri sejak tahun 2000 dan memiliki lebih dari 1.000 karyawan yang tersebar di seluruh penjuru negeri. Meskipun perusahaan terus berkembang secara skala bisnis, departemen Human Resources (HR) menghadapi tantangan serius dalam mempertahankan talenta. Saat ini, tingkat *attrition rate* (rasio jumlah karyawan yang keluar dibandingkan total karyawan keseluruhan) tercatat melebihi 10% (pada 1.058 catatan karyawan berlabel valid terukur **16,92%**, yakni 179 dari 1.058 karyawan). Tingginya angka keluarnya karyawan ini berpotensi meningkatkan biaya rekrutmen, beban pelatihan karyawan baru, serta mengganggu stabilitas operasional tim.
 
 ## Permasalahan Bisnis
 Berdasarkan latar belakang tersebut, permasalahan utama yang ingin diselesaikan dalam proyek ini adalah:
@@ -13,12 +13,12 @@ Berdasarkan latar belakang tersebut, permasalahan utama yang ingin diselesaikan 
 Cakupan pekerjaan pada proyek ini meliputi:
 1. **Data Understanding & Data Preparation**: Melakukan inspeksi struktur data, pembersihan data, validasi nilai duplikat/kosong, serta transformasi label kategori agar siap dianalisis.
 2. **Exploratory Data Analysis (EDA)**: Mengidentifikasi pola hubungan antara variabel karyawan dengan status *attrition* untuk menjawab pertanyaan bisnis HR.
-3. **Modeling & Evaluation (Opsional / Pendukung)**: Membangun model *machine learning* untuk memprediksi risiko *attrition* karyawan serta melihat tingkat kepentingan setiap fitur (*feature importance*).
+3. **Modeling & Evaluation (Opsional / Pendukung)**: Melatih model klasifikasi (*Logistic Regression* dan *Random Forest Classifier* dengan `class_weight='balanced'`) untuk memprediksi risiko *attrition* karyawan, menyimpan artefak di folder `model/`, serta menyediakan skrip inferensi `prediction.py`.
 4. **Business Dashboard & Rekomendasi**: Membuat dashboard interaktif untuk departemen HR dan menyusun rekomendasi *action items* berbasis data.
 
 ## Persiapan
-- Sumber data: Dataset karyawan internal Jaya Jaya Maju (`employee_data.csv` / hasil pembersihan `employee_data_clean` sebanyak 1.058 baris dan 37 kolom) yang mencakup atribut demografis, metrik pekerjaan, kompensasi, tingkat kepuasan, serta status *attrition*.
-- Setup environment: Eksplorasi, pembersihan data, dan pemodelan dilakukan menggunakan Google Colab (Python 3) dengan *library* utama `pandas`, `numpy`, `matplotlib`, `seaborn`, dan `scikit-learn`, serta visualisasi akhir menggunakan Tableau Public.
+- Sumber data: Dataset resmi Dicoding (`employee_data.csv`, dimuat langsung dari `https://raw.githubusercontent.com/dicodingacademy/dicoding_dataset/refs/heads/main/employee/employee_data.csv`, 1.470 baris awal dan 35 kolom, dengan 1.058 baris berlabel `Attrition` valid setelah pembersihan di `notebook.ipynb`).
+- Setup environment: Eksplorasi, pembersihan data, dan pemodelan dilakukan menggunakan Google Colab (Python 3) dengan *library* utama `pandas`, `numpy`, `matplotlib`, `seaborn`, `scikit-learn`, dan `joblib` (sesuai `requirements.txt`), serta visualisasi akhir menggunakan Tableau Public.
 
 ## Business Dashboard
 Dashboard interaktif **HR Attrition Analysis Dashboard — Jaya Jaya Maju** disusun untuk membantu tim HR memantau ringkasan metrik utama dan titik rawan *attrition* dalam satu tampilan:
@@ -30,8 +30,7 @@ Dashboard interaktif **HR Attrition Analysis Dashboard — Jaya Jaya Maju** disu
 
 Tautan dashboard: [Tableau Public — HR Attrition Analysis Dashboard - Jaya Jaya Maju](https://public.tableau.com/app/profile/dea.yuliani.sabrina/viz/HRAttributionAnalysisDashboard-JayaJayaMaju/Dashboard1)
 
-<img width="416" height="274" alt="image" src="https://github.com/user-attachments/assets/fd75c094-ab67-456d-b939-e66fb454ba34" />
-
+![HR Attrition Analysis Dashboard](contoh-dashboard.jpg)
 
 ## Conclusion
 Tingkat *attrition rate* Jaya Jaya Maju (**16,92%**, 179 dari 1.058 karyawan) berada di atas ambang 10% dan tidak merata di seluruh organisasi. Tekanan beban kerja—terutama lembur (**31,92%**), kombinasi rendahnya kepuasan kerja dan *work-life balance* (**44,44%**), serta peran dengan turnover tinggi seperti *Sales Representative* (**43,10%**) dan *Laboratory Technician* (**26,06%**) menjadi indikator utama yang perlu ditangani secara terarah.
@@ -40,4 +39,4 @@ Tingkat *attrition rate* Jaya Jaya Maju (**16,92%**, 179 dari 1.058 karyawan) be
 - Evaluasi kuota dan kebijakan lembur (*OverTime*) pada tim dengan atrisi tinggi, disertai rotasi beban kerja dan batas jam lembur mingguan.
 - Prioritaskan program retensi dan *stay interview* untuk peran berisiko tinggi (*Sales Representative* dan *Laboratory Technician*), termasuk peninjauan skema insentif/kompensasi serta jalur karier.
 - Luncurkan intervensi *well-being* dan *check-in* manajer-karyawan pada segmen dengan *Job Satisfaction* dan *Work Life Balance* rendah sebelum terjadi pengunduran diri.
-- Gunakan dashboard Tableau Public sebagai *review* bulanan HR & *People Analytics*, sambil melengkapi pemantauan dengan *early-warning score* dari model klasifikasi risiko atrisi (sesuaikan bagian angka/metrik modeling dengan output final di *notebook* Anda).
+- Gunakan dashboard Tableau Public sebagai *review* bulanan HR & *People Analytics*, sambil memanfaatkan artefak di `model/` dan `prediction.py` (ROC-AUC *Random Forest* **0,8070**, *Logistic Regression* **0,8048**) sebagai sinyal awal pendukung keputusan HR.
